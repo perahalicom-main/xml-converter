@@ -1,0 +1,5 @@
+{
+  "name": "XML to CSV Processor",
+  "description": "A professional tool to parse specific XML product feeds, group stock data by dimensions, and generate localized SKU mappings into a downloadable CSV format.",
+  "requestFramePermissions": []
+}
